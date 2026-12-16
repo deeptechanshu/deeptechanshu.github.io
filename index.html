@@ -42,7 +42,7 @@ nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:10px
 nav .links a:hover{background:#ffffff12;color:#fff}
 @media(max-width:760px){nav .wrap{flex-wrap:wrap;padding-block:8px}nav b{width:100%}nav .links{margin-inline:-12px}}
 </style>
-<nav><div class="wrap"><b><img src="icon-192.png" alt="">Kumar Samvaad</b><div class="links"><a href="#intro">Intro</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#moments">Moments</a><a href="#channels">Channels</a><a href="#recruiters">Recruiters</a><a href="#feedback">Feedback</a></div></div></nav>
+<nav><div class="wrap"><b><img src="icon-192.png" alt="">Kumar Samvaad</b><div class="links"><a href="#app">App</a><a href="#intro">Intro</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#moments">Moments</a><a href="#channels">Channels</a><a href="#recruiters">Recruiters</a><a href="#feedback">Feedback</a></div></div></nav>
 
 <style>
 .hero{padding:56px 0 72px}
@@ -74,12 +74,35 @@ nav .links a:hover{background:#ffffff12;color:#fff}
   <p>Senior Software Engineer turned teacher. I teach in a government school in Bihar and mentor students across India online, the way schools never did.</p>
   <div class="chips"><span>Ex Sr. Software Engineer, Infosys Bengaluru</span><span>Computer Science Teacher</span><span>Online Mentor</span><span>Poet</span></div>
   <div class="facts"><div><small>Industry</small><b>Sr. Software Engineer, Infosys</b></div><div><small>Mentoring</small><b>Class 10 · 12 · B.Tech CS</b></div><div><small>Subjects</small><b>Maths · Science · CS · English</b></div></div>
-  <div class="cta"><a class="btn fill" href="#intro" id="heroPlay">▶ Watch my journey</a><a class="btn" href="#channels">Kumar Samvaad</a><a class="btn" href="#recruiters">Contact</a></div>
+  <div class="cta"><a class="btn fill" href="#intro" id="heroPlay">▶ Watch my journey</a><a class="btn" href="#channels">Kumar Samvaad</a><a class="btn" href="#app">📲 Install app</a><a class="btn" href="#recruiters">Contact</a></div>
  </div>
  <div class="pic">
   <img src="p-face.jpg" alt="Anshu Kumar (Kumar Sir)">
  </div>
 </div></header>
+
+<style>
+#app{background:var(--y);color:#101418}
+#app .lead{color:#3d3500}
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.apps>div{background:#fff;border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 10px 30px #10141818}
+.apps h3{font-size:22px}
+.apps p{margin:0;color:#475569;font-size:15px}
+.apps ol{margin:0;padding-left:20px;color:#475569;font-size:15px}
+.apps .btn{align-self:flex-start;background:#101418;color:#fff;border-color:#101418;margin-top:auto}
+.apps .tag{font-size:12.5px;font-weight:800;background:#101418;color:var(--y);border-radius:6px;padding:2px 8px;align-self:flex-start}
+#instNote{min-height:1.4em;font-weight:600}
+@media(max-width:860px){.apps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="app"><div class="wrap">
+ <h2>Get the Kumar Samvaad app</h2>
+ <p class="lead">Free for every student. Install it once, and the Kumar Samvaad icon sits on your home screen and opens like any other app, even with weak internet.</p>
+ <div class="apps">
+  <div><span class="tag">Android · Recommended</span><h3>Install in one tap</h3><p>Open this site in Chrome and tap the button. If no pop-up appears, tap Chrome's ⋮ menu, then "Install app" or "Add to Home screen".</p><span id="instNote" aria-live="polite"></span><button type="button" class="btn" id="inst">📲 Install app</button></div>
+  <div><span class="tag">Android · APK file</span><h3>Download the app file</h3><ol><li>Tap Download and open the file.</li><li>If asked, allow "Install unknown apps" for your browser.</li><li>Tap Install.</li></ol><a class="btn" href="kumar-samvaad.apk" download>⬇ Download APK</a></div>
+  <div><span class="tag">iPhone / iPad</span><h3>Add to Home Screen</h3><ol><li>Open this site in Safari.</li><li>Tap the Share button.</li><li>Choose "Add to Home Screen", then Add.</li></ol></div>
+ </div>
+</div></section>
 
 <style>
 #intro{background:var(--dk);color:#eef1f5;padding-top:72px}
@@ -453,6 +476,12 @@ const fnote=$("fnote");
 $("fb").onsubmit=e=>{e.preventDefault();const a=document.createElement("a");a.href=gm(`Kumar Samvaad feedback from ${$("fr").value}`,fbText());a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
  fnote.textContent="Gmail opened with your feedback. Press Send there. No Gmail? Copy the message and email it to "+EMAIL+"."};
 $("fc").onclick=()=>copy(fbText(),fnote,"Message copied. Paste it in an email to "+EMAIL+".");
+/* Install app */
+let dp=null;const inst=$("inst"),inote=$("instNote");
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;inote.textContent="Ready to install on this phone."});
+addEventListener("appinstalled",()=>{inote.textContent="Installed! Find Kumar Samvaad on your home screen.";dp=null});
+if(matchMedia("(display-mode: standalone)").matches){inote.textContent="You're already using the app.";inst.hidden=true}
+inst.onclick=async()=>{if(dp){dp.prompt();try{const r=await dp.userChoice;inote.textContent=r.outcome==="accepted"?"Installing…":"No problem, you can install anytime."}catch(e){}dp=null}else{inote.textContent=/iphone|ipad/i.test(navigator.userAgent)?"On iPhone: Safari → Share → Add to Home Screen.":"Tap Chrome's ⋮ menu → Install app (or Add to Home screen). Or use the APK download."}};
 if("serviceWorker" in navigator&&window.top===window.self){try{navigator.serviceWorker.register("sw.js")}catch(e){}}
 }
 </script>

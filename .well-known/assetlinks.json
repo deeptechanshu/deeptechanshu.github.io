@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.kumarsamvaad.app",
+        "sha256_cert_fingerprints": ["92:A5:93:3C:43:99:80:63:EB:DF:CB:08:AD:44:1A:51:19:1B:73:DF:F8:9F:76:8C:7A:88:CE:83:42:EB:FD:ED"]
+      }
+    }]
