@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anshu Kumar — Kumar Samvaad</title>
+<meta name="claude:search" content="A personal portfolio web app for a former senior software engineer turned teacher and online mentor, with an animated treasure-map intro film of his journey, a career timeline, photo moments, his YouTube, Instagram and Telegram channels, and feedback and recruiter contact by email. Clean professional engineer style in white, charcoal and yellow with Manrope type. A personal website, resume page or link-in-bio hub.">
+<meta name="description" content="Anshu Kumar (Kumar Sir) — Ex Sr. Software Engineer, Infosys Bengaluru · Computer Science Teacher · Online mentor for Class 10, 12 and B.Tech CS · Founder, Kumar Samvaad.">
+<meta name="theme-color" content="#101418">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f5);--slate:light-dark(#475569,#9aa6b5);--card:light-dark(#f4f6f8,#171c23);--line:light-dark(#e2e7ee,#28303a);--y:#ffd84a;--dk:#101418}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.6vw,46px);margin-bottom:12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}
+.lead{color:var(--slate);max-width:62ch;margin:0 0 34px;font-size:17px}
+button,.btn{font:700 15.5px Manrope,sans-serif;min-height:44px;padding:10px 20px;border-radius:12px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.fill{background:var(--y);border-color:var(--y);color:#101418}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--dk);color:#eef1f5;border-bottom:1px solid #ffffff14}
+nav .wrap{display:flex;align-items:center;gap:16px;min-height:62px}
+nav b{display:flex;align-items:center;gap:10px;font-size:19px;margin-inline-end:auto;white-space:nowrap}
+nav b img{width:34px;height:34px;border-radius:9px}
+nav .links{display:flex;gap:2px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;font-size:15px;color:#c9d1dc}
+nav .links a:hover{background:#ffffff12;color:#fff}
+@media(max-width:760px){nav .wrap{flex-wrap:wrap;padding-block:8px}nav b{width:100%}nav .links{margin-inline:-12px}}
+</style>
+<nav><div class="wrap"><b><img src="icon-192.png" alt="">Kumar Samvaad</b><div class="links"><a href="#intro">Intro</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#moments">Moments</a><a href="#channels">Channels</a><a href="#recruiters">Recruiters</a><a href="#feedback">Feedback</a></div></div></nav>
+
+<style>
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(46px,7vw,80px)}
+.hero .hi{font-size:clamp(20px,2.4vw,26px);font-weight:700;color:var(--slate);margin:10px 0 22px}
+.hero .hi span{background:var(--y);color:#101418;padding:0 8px;border-radius:6px}
+.hero p{font-size:18.5px;max-width:42ch;margin:0 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:28px;max-width:600px}
+.facts div{border-left:3px solid var(--y);padding:4px 0 4px 12px}
+.facts small{display:block;color:var(--slate);font-weight:700;font-size:13px}
+.facts b{font-size:15px;line-height:1.35;display:block}
+@media(max-width:560px){.facts{grid-template-columns:minmax(0,1fr)}}
+.chips span{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:6px 12px;font-weight:600;font-size:14.5px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.pic{position:relative;max-width:460px;width:100%;justify-self:center;padding:14px}
+.pic::before{content:"";position:absolute;inset:0;background:var(--y);border-radius:50%}.pic::after{content:"";position:absolute;inset:-14px;border:2px dashed var(--line);border-radius:50%}
+.pic img{position:relative;display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid var(--bg);box-shadow:0 30px 60px #10141833}
+.term{position:absolute;left:0;bottom:0;width:min(330px,82%);background:#101418;color:#d7dee8;border-radius:14px;padding:14px 16px;font:500 13.5px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;box-shadow:0 18px 40px #0005;border:1px solid #ffffff1a}
+.term i{display:flex;gap:6px;margin-bottom:8px}.term i b{width:10px;height:10px;border-radius:50%;background:#ff5f57}.term i b+b{background:#febc2e}.term i b+b+b{background:#28c840}
+.term .k{color:var(--y)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px}.pic{max-width:380px;order:-1}}
+</style>
+<header class="hero"><div class="wrap">
+ <div>
+  <h1>Anshu Kumar</h1>
+  <div class="hi"><span>Kumar Sir</span> · Engineer turned educator</div>
+  <p>Senior Software Engineer turned teacher. I teach in a government school in Bihar and mentor students across India online, the way schools never did.</p>
+  <div class="chips"><span>Ex Sr. Software Engineer, Infosys Bengaluru</span><span>Computer Science Teacher</span><span>Online Mentor</span><span>Poet</span></div>
+  <div class="facts"><div><small>Industry</small><b>Sr. Software Engineer, Infosys</b></div><div><small>Mentoring</small><b>Class 10 · 12 · B.Tech CS</b></div><div><small>Subjects</small><b>Maths · Science · CS · English</b></div></div>
+  <div class="cta"><a class="btn fill" href="#intro" id="heroPlay">▶ Watch my journey</a><a class="btn" href="#channels">Kumar Samvaad</a><a class="btn" href="#recruiters">Contact</a></div>
+ </div>
+ <div class="pic">
+  <img src="p-face.jpg" alt="Anshu Kumar (Kumar Sir)">
+ </div>
+</div></header>
+
+<style>
+#intro{background:var(--dk);color:#eef1f5;padding-top:72px}
+#intro .lead{color:#9aa6b5}
+.film{background:#0a0e14;border-radius:22px;padding:12px;border:1px solid #ffffff14;box-shadow:0 30px 80px #0008}
+.stage{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0e1420;cursor:pointer}
+.stage>svg,.stage>canvas{position:absolute;inset:0;width:100%;height:100%}
+.stage>canvas{pointer-events:none}
+.glyph{fill:#3a4a63;font:800 26px Manrope,sans-serif;animation:fl 7s ease-in-out infinite alternate;transform-box:fill-box}
+.glyph:nth-child(2n){animation-duration:9s;animation-delay:-3s}
+@keyframes fl{to{transform:translateY(-22px)}}
+.ring{transform-box:fill-box;transform-origin:center;animation:pl 2.2s ease-out infinite}
+@keyframes pl{from{transform:scale(.6);opacity:.9}to{transform:scale(2.4);opacity:0}}
+.lid{transform-box:fill-box;transform-origin:15% 100%;transition:transform .9s cubic-bezier(.3,1.7,.5,1)}
+.open .lid{transform:rotate(-38deg) translate(-4px,-10px)}
+.rays{opacity:0;transform-box:fill-box;transform-origin:center;transition:opacity .8s}
+.open .rays{opacity:1;animation:sp 6s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.shake{animation:sh .12s linear infinite}
+@keyframes sh{0%{transform:translate(880px,470px) rotate(-4deg)}50%{transform:translate(880px,470px) rotate(4deg)}100%{transform:translate(880px,470px) rotate(-4deg)}}
+.card{position:absolute;top:8%;width:36%;background:#fff;color:#101418;border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:10px;box-shadow:0 24px 60px #000a,0 0 0 3px var(--y);opacity:0;transform:perspective(800px) rotateY(-18deg) scale(.85);transition:opacity .5s,transform .7s cubic-bezier(.2,1.4,.4,1)}
+.card.show{opacity:1;transform:none}
+.card.r{right:4%}.card.l{left:4%}
+.card.big{left:50%;right:auto;top:50%;width:min(620px,84%);flex-direction:row;align-items:center;gap:20px;transform:translate(-50%,-44%) scale(.7)}
+.card.big .ph{width:44%;flex:none}.card.big h3{font-size:clamp(24px,3vw,36px)}.card.big p{font-size:15px}
+.card.big.show{transform:translate(-50%,-50%) scale(1)}
+.card .ph{width:100%;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#101418;display:grid;place-items:center}
+.card.big .ph{aspect-ratio:1}
+.card .ph{position:relative}.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;opacity:0;transform:scale(1.22) translate(var(--dx,0),var(--dy,0));transition:opacity .8s,transform 2.6s cubic-bezier(.2,.6,.3,1)}.card .ph img.on{opacity:1;transform:scale(1.04) translate(0,0)}
+.dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:6px;z-index:2}.dots i{width:8px;height:8px;border-radius:9px;background:#ffffff80;transition:width .3s,background .3s}.dots i.on{width:22px;background:var(--y)}
+.card.multi{width:40%}
+.card .ph b{font-size:68px;font-weight:800;color:var(--y)}
+.card small{display:inline-block;font-weight:800;font-size:12.5px;background:var(--y);border-radius:6px;padding:2px 8px;margin-bottom:4px}
+.card h3{font-size:clamp(17px,2vw,24px)}
+.card p{margin:4px 0 0;font-size:14px;color:#475569}
+.title{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:radial-gradient(circle,#101418cc,#0a0e14f2);opacity:0;transition:opacity .6s;pointer-events:none}
+.title.show{opacity:1}
+.title small{color:var(--y);font-weight:800;font-size:clamp(13px,1.6vw,16px)}
+.title h3{font-size:clamp(32px,6vw,64px);background:linear-gradient(90deg,#fff 20%,var(--y) 50%,#fff 80%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh2 2.4s linear infinite}
+@keyframes sh2{to{background-position:-200% 0}}
+.title p{color:#c9d1dc;margin:8px 0 0;font-weight:600}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:16px 20px;background:linear-gradient(transparent,#0a0e14ee 45%);color:#fff;font-size:clamp(14.5px,1.6vw,18px);font-weight:600;text-align:center;min-height:3.6em}
+.chap{position:absolute;top:14px;left:16px;font-weight:800;font-size:13px;color:#101418;background:var(--y);border-radius:8px;padding:4px 10px;opacity:0;transition:opacity .4s}
+.chap.show{opacity:1}
+.bar{display:flex;align-items:center;gap:12px;padding:12px 4px 2px}
+.bar button{color:#eef1f5;border-color:#eef1f566;padding:8px 16px}
+.track{flex:1;height:6px;border-radius:9px;background:#ffffff1f;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--y)}
+.bar span{font:600 13.5px Manrope;min-width:84px;text-align:end;color:#9aa6b5}
+@media(max-width:700px){.stage{aspect-ratio:3/4}.card.l,.card.r{left:4%;right:4%;top:auto;bottom:70px;width:auto;flex-direction:row;align-items:center;transform:translateY(20px) scale(.92)}.card.l.show,.card.r.show{transform:none}.card .ph{width:40%;flex:none}.card .ph b{font-size:40px}.card p{display:none}.card.big{width:60%;top:44%;flex-direction:column;align-items:stretch;gap:6px;text-align:center}.card.big h3{font-size:20px}.card.big p{font-size:12.5px}.card.big .ph{width:100%}.card.big p{display:block}.cap{font-size:14px;padding:10px 12px}}
+</style>
+<section id="intro"><div class="wrap">
+ <h2>The treasure hunt</h2>
+ <p class="lead">My journey as a short animated film: from Computer Science graduate to Infosys, to the classroom, to students across India, and the treasure waiting at the end.</p>
+ <div class="film">
+  <div class="stage" id="stage">
+   <svg id="map" viewBox="0 0 1000 620" preserveAspectRatio="xMidYMid slice" aria-label="Animated treasure map of Anshu Kumar's journey">
+    <defs>
+     <pattern id="g1" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#18233a" stroke-width="1"/></pattern>
+     <pattern id="g2" width="125" height="125" patternUnits="userSpaceOnUse"><path d="M125 0H0V125" fill="none" stroke="#22314d" stroke-width="1.5"/></pattern>
+     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+     <radialGradient id="vig"><stop offset="60%" stop-color="#0e1420" stop-opacity="0"/><stop offset="100%" stop-color="#05070b" stop-opacity=".8"/></radialGradient>
+    </defs>
+    <rect x="-500" y="-500" width="2000" height="1620" fill="#0e1420"/><rect width="1000" height="620" fill="url(#g1)"/><rect width="1000" height="620" fill="url(#g2)"/>
+    <g id="glyphs"></g>
+    <g id="circuit" fill="none" stroke="#26385a" stroke-width="3"></g>
+    <g transform="translate(920 80)" stroke="#3a4a63" stroke-width="3" fill="none"><circle r="38"/><circle r="26" stroke-dasharray="3 6"/><path d="M0-52V52M-52 0H52"/><path d="M0-34L8 0 0 34-8 0Z" fill="#ffd84a" stroke="none"/><text y="-58" text-anchor="middle" fill="#6b7d99" stroke="none" font-family="Manrope" font-weight="800" font-size="20">N</text></g>
+    <path id="route" d="M150 170 C 110 330, 290 470, 390 480 S 560 210, 640 150 S 780 300, 700 410 S 820 540, 880 470" fill="none" stroke="#4b5d7a" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+    <path id="trail" d="M150 170 C 110 330, 290 470, 390 480 S 560 210, 640 150 S 780 300, 700 410 S 820 540, 880 470" fill="none" stroke="#ffd84a" stroke-width="6" stroke-linecap="round" filter="url(#glow)"/>
+    <g id="stops" font-family="Manrope" font-weight="800" font-size="24" fill="#eef1f5"></g>
+    <g id="chest" transform="translate(880 470)">
+     <g class="rays" fill="#ffd84a" opacity=".9" id="rays"></g>
+     <ellipse cx="0" cy="34" rx="64" ry="12" fill="#000" opacity=".4"/>
+     <rect x="-50" y="-28" width="100" height="60" rx="8" fill="#8a4b1c" stroke="#101418" stroke-width="4"/>
+     <rect x="-50" y="-6" width="100" height="11" fill="#ffd84a" stroke="#101418" stroke-width="3"/>
+     <rect x="-9" y="-12" width="18" height="22" rx="3" fill="#ffd84a" stroke="#101418" stroke-width="3"/>
+     <g class="lid"><path d="M-52-28 Q0-76 52-28Z" fill="#a85a22" stroke="#101418" stroke-width="4"/><path d="M-30-30 Q0-60 30-30" fill="none" stroke="#ffd84a" stroke-width="5"/></g>
+    </g>
+    <g id="pin"><circle class="ring" r="16" fill="none" stroke="#ffd84a" stroke-width="3"/><circle r="13" fill="#ffd84a" stroke="#101418" stroke-width="4" filter="url(#glow)"/></g>
+    <rect x="-500" y="-500" width="2000" height="1620" fill="url(#vig)" pointer-events="none"/>
+   </svg>
+   <canvas id="fx"></canvas>
+   <div class="chap" id="chap"></div>
+   <div class="card" id="card"></div>
+   <div class="title" id="ttl"><small>A KUMAR SAMVAAD FILM</small><h3>The Treasure Hunt</h3><p>The journey of Anshu Kumar</p></div>
+   <div class="cap" id="cap" aria-live="polite"></div>
+  </div>
+  <div class="bar"><button type="button" id="play">▶ Play</button><div class="track"><i id="prog"></i></div><span id="time">0:00</span></div>
+ </div>
+</div></section>
+
+<style>
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.trio div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.trio h3{font-size:26px}
+.trio small{display:block;font-weight:700;color:var(--slate);margin:2px 0 10px}
+.trio p{margin:0}
+.trio div:first-child{background:var(--y);color:#101418;border-color:var(--y)}.trio div:first-child small{color:#5b4a00}
+@media(max-width:860px){.trio{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap">
+ <h2>Code, classroom and words</h2>
+ <p class="lead">Kalam • Code • Kaksha. Three things I've spent my life on, and Kumar Samvaad is where they meet.</p>
+ <div class="trio">
+  <div><h3>Code</h3><small>Engineer</small><p>Computer Science graduate and former Senior Software Engineer at Infosys, Electronic City, Bengaluru. Full-stack: React.js, Node.js, MongoDB and AWS.</p></div>
+  <div><h3>Kaksha</h3><small>Educator and mentor</small><p>Government teacher in Bihar, selected through BPSC and trained at BIPARD Gaya. Online, I guide Class 10, Class 12 and B.Tech CS students across India in Mathematics, Science, Computer Science and English.</p></div>
+  <div><h3>Kalam</h3><small>Poet</small><p>I write poetry out of passion, not as a profession. Words help me teach better and say what textbooks don't.</p></div>
+ </div>
+</div></section>
+
+<style>
+#journey{background:var(--card);border-block:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:24px}
+.tl::before{content:"";position:absolute;inset-block:10px;inset-inline-start:13px;width:2px;background:var(--line)}
+.tl li{position:relative;padding-inline-start:50px}
+.tl li::before{content:"";position:absolute;inset-inline-start:4px;top:5px;width:20px;height:20px;border-radius:6px;background:var(--bg);border:2px solid var(--ink)}
+.tl li.now::before{background:var(--y);border-color:var(--y);box-shadow:0 0 0 6px #ffd84a40}
+.tl em{font-style:normal;font-weight:700;color:var(--slate);font-size:14px}
+.tl h3{font-size:23px;margin:2px 0 4px}
+.tl p{margin:0;color:var(--slate);max-width:70ch}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:44px}
+.skills span{background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:5px 12px;font-weight:600;font-size:14.5px}
+</style>
+<section id="journey"><div class="wrap">
+ <h2>Journey</h2>
+ <p class="lead">An engineer who chose the classroom, and then took it online.</p>
+ <ol class="tl" id="tl"></ol>
+ <div class="skills" id="skills"></div>
+</div></section>
+
+<style>
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filt button{border:1.5px solid var(--line);background:var(--card);padding:8px 16px;min-height:42px}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gal{columns:4 240px;column-gap:16px}
+.gal figure{margin:0 0 16px;break-inside:avoid;position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;background:var(--card)}
+.gal img{width:100%;display:block;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(transparent,#101418d0);color:#fff;font-weight:700;font-size:14px}
+.lb{position:fixed;inset:0;z-index:20;background:#0a0e14f2;display:none;place-items:center;padding:20px}
+.lb.on{display:grid}
+.lb figure{margin:0;max-width:min(1000px,100%);text-align:center;color:#eef1f5}
+.lb img{max-width:100%;max-height:78vh;border-radius:14px;display:block;margin:0 auto}
+.lb figcaption{margin-top:12px;font-weight:700}
+.lb .x{position:absolute;top:14px;right:14px;color:#fff;border-color:#ffffff55}
+.lb .nv{position:absolute;top:50%;transform:translateY(-50%);color:#fff;border-color:#ffffff55;font-size:22px}
+.lb .pv{left:14px}.lb .nx{right:14px}
+</style>
+<section id="moments"><div class="wrap">
+ <h2>Moments</h2>
+ <p class="lead">College days, life at Infosys and in Bengaluru, training and teaching, and the things I do beyond work. Tap any photo to see it big.</p>
+ <div class="filt" id="filt"></div>
+ <div class="gal" id="gal"></div>
+ <button type="button" class="btn" id="more" style="margin-top:8px">Show all photos</button>
+ <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" class="x" id="lbx">Close ✕</button><button type="button" class="nv pv" id="lbp" aria-label="Previous photo">‹</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure><button type="button" class="nv nx" id="lbn" aria-label="Next photo">›</button></div>
+</div></section>
+
+<style>
+#channels{background:var(--card);border-block:1px solid var(--line)}
+.banner{width:100%;display:block;border-radius:20px;margin-bottom:20px}
+.ch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ch a{display:flex;flex-direction:column;gap:8px;text-decoration:none;border-radius:18px;padding:24px;background:var(--bg);border:1px solid var(--line);transition:transform .2s,border-color .2s}
+.ch a:hover{transform:translateY(-4px);border-color:var(--ink)}
+.ch .ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center}
+.ch .ic svg{width:26px;height:26px}
+.ch h3{font-size:24px}
+.ch .h{font-weight:700;color:var(--slate)}
+.ch p{margin:0}
+.ch .go{margin-top:auto;padding-top:8px;font-weight:800}
+@media(max-width:860px){.ch{grid-template-columns:minmax(0,1fr)}}
+.focus{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.focus span{background:var(--y);color:#101418;border-radius:10px;padding:8px 14px;font-weight:700}
+</style>
+<section id="channels"><div class="wrap">
+ <h2>Kumar Samvaad</h2>
+ <p class="lead">Started recently, at the end of 2026. Board-exam preparation, concepts explained simply, and honest guidance for students, in Hindi and English.</p>
+ <img class="banner" src="p-banner.jpg" alt="Kumar Samvaad banner: Anshu Kumar, Ex Sr. Software Engineer, Infosys Bengaluru · Computer Science Teacher · Poet · @kumarsamvaad">
+ <div class="ch" id="ch"></div>
+ <div class="focus"><span>Class 10</span><span>Class 12</span><span>B.Tech CS</span><span>Mathematics</span><span>Science</span><span>Computer Science</span><span>English</span></div>
+</div></section>
+
+<style>
+#recruiters{background:var(--dk);color:#eef1f5}
+#recruiters .lead{color:#9aa6b5}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:12px}
+.mail code{font:800 clamp(20px,3.2vw,30px) Manrope,sans-serif;color:var(--y);overflow-wrap:anywhere}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:36px}
+.why div{border-top:2px solid var(--y);padding-top:12px}
+.why b{display:block;font-size:20px}
+.why span{color:#9aa6b5}
+.note{font-size:14px;color:inherit;opacity:.8;min-height:1.6em}
+</style>
+<section id="recruiters"><div class="wrap">
+ <h2>For recruiters and collaborators</h2>
+ <p class="lead">Teaching and mentoring roles, EdTech, curriculum and content work, software projects or brand collaborations. Write to me directly and I'll reply.</p>
+ <div class="mail"><code>anshu.deeptech@gmail.com</code><button type="button" id="copy">Copy email</button></div>
+ <div class="mail"><a class="btn fill" id="gm" target="_blank" rel="noopener">Write in Gmail</a><a class="btn" href="mailto:anshu.deeptech@gmail.com?subject=Opportunity%20for%20Anshu%20Kumar">Other mail app</a></div>
+ <div class="note" id="cnote" aria-live="polite"></div>
+ <div class="why">
+  <div><b>Industry + classroom</b><span>Production software at Infosys, and real students every day.</span></div>
+  <div><b>Full-stack</b><span>React.js, Node.js, MongoDB, AWS.</span></div>
+  <div><b>Pan-India mentoring</b><span>Class 10, 12 and B.Tech CS: Maths, Science, CS and English.</span></div>
+  <div><b>Trained educator</b><span>BPSC-selected, trained at BIPARD Gaya.</span></div>
+ </div>
+</div></section>
+
+<style>
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:820px}
+label{display:grid;gap:6px;font-weight:700;font-size:14.5px}
+input,select,textarea{font:16px Manrope,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+textarea{min-height:130px;resize:vertical}
+.full{grid-column:1/-1}
+.stars{display:flex;gap:4px}
+.stars button{border:0;padding:0;width:44px;height:44px;font-size:30px;color:var(--line);border-radius:8px}
+.stars button.on{color:#f5b800}
+.act{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.act .btn.fill{border:0}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="feedback"><div class="wrap">
+ <h2>Your feedback</h2>
+ <p class="lead">Student, parent, teacher or viewer: tell me what helped, what didn't, and what you want next. Your message opens ready to send from your own email.</p>
+ <form id="fb">
+  <label>Your name<input id="fn" autocomplete="name" required></label>
+  <label>You are a<select id="fr"><option>Student</option><option>Parent</option><option>Teacher</option><option>Viewer</option><option>Recruiter</option><option>Other</option></select></label>
+  <div class="full"><label id="rl">Rating</label><div class="stars" id="stars" role="radiogroup" aria-labelledby="rl"></div></div>
+  <label class="full">Message<textarea id="fm" required placeholder="Which video or class helped you? What should Kumar Samvaad cover next?"></textarea></label>
+  <div class="full act"><button class="btn fill" type="submit">Send feedback</button><button type="button" id="fc">Copy message</button><span class="note" id="fnote" aria-live="polite"></span></div>
+ </form>
+</div></section>
+
+<style>
+footer{background:var(--dk);color:#eef1f5;padding:40px 0;border-top:1px solid #ffffff14}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer b{font-size:22px;display:block}
+footer .s{display:flex;flex-wrap:wrap;gap:10px}
+footer .s a{font-weight:700;text-decoration:none;border:1.5px solid #eef1f566;border-radius:10px;padding:8px 16px}
+</style>
+<footer><div class="wrap">
+ <div><b>Kumar Samvaad with Kumar Sir</b><span style="color:#9aa6b5">Learn • Discuss • Grow · © 2026 Anshu Kumar</span></div>
+ <div class="s" id="fs"></div>
+</div></footer>
+
+<script>
+{
+const EMAIL="anshu.deeptech@gmail.com";
+const $=id=>document.getElementById(id);
+const ico={
+ yt:'<svg viewBox="0 0 24 24" fill="#fff"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>',
+ ig:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>',
+ tg:'<svg viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9L1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>'
+};
+const CH=[
+ {k:"yt",c:"#e0261b",n:"YouTube",h:"@kumarsamvaad",u:"https://www.youtube.com/@kumarsamvaad",d:"Full lessons and the science series: animated concepts with Kumar Sir explaining. Hindi with English lines for CBSE students."},
+ {k:"ig",c:"#c13584",n:"Instagram",h:"@kumarsamvaad",u:"https://www.instagram.com/kumarsamvaad",d:"Daily reels: board-level questions, quick tricks, science in a minute and guidance for students."},
+ {k:"tg",c:"#229ed9",n:"Telegram",h:"@kumarsamvaad",u:"https://t.me/kumarsamvaad",d:"Board-exam preparation and doubt discussion, with class notes, solutions and daily PDFs."}
+];
+$("ch").innerHTML=CH.map(c=>`<a href="${c.u}" target="_blank" rel="noopener"><span class="ic" style="background:${c.c}">${ico[c.k]}</span><h3>${c.n}</h3><span class="h">${c.h}</span><p>${c.d}</p><span class="go">Open ${c.n} →</span></a>`).join("");
+$("fs").innerHTML=CH.map(c=>`<a href="${c.u}" target="_blank" rel="noopener">${c.n}</a>`).join("");
+
+const TL=[
+ {t:"Education",h:"Computer Science Graduate",p:"Algorithms, systems and the habit of building things."},
+ {t:"Industry",h:"Senior Software Engineer, Infosys",p:"Electronic City, Bengaluru. Production work with React.js, Node.js, MongoDB and AWS."},
+ {t:"The turn",h:"Government Teacher, Bihar",p:"Selected through BPSC and trained at BIPARD Gaya. Teaching Computer Science to Classes 11 and 12."},
+ {t:"Present",h:"Online mentor, pan India",p:"Helping students online, teaching and mentoring them the way schools never did. Class 10, Class 12 and B.Tech CS: Mathematics, Science, Computer Science and English.",now:1},
+ {t:"End of 2026 →",h:"Founder, Kumar Samvaad",p:"Started recently. YouTube, Instagram and Telegram for students across India.",now:1}
+];
+$("tl").innerHTML=TL.map(x=>`<li${x.now?' class="now"':''}><em>${x.t}</em><h3>${x.h}</h3><p>${x.p}</p></li>`).join("");
+$("skills").innerHTML=["React.js","Node.js","MongoDB","AWS","JavaScript","C++","SQL","Data Structures","Teaching CS 11–12","Mentoring Class 10, 12 & B.Tech CS","Mathematics","Science","English","Hindi + English content"].map(s=>`<span>${s}</span>`).join("");
+
+const G=[
+ ["c-solo.jpg","College days","c"],["c-library.jpg","In the college library","c"],["c-heritage.jpg","Exploring heritage sites","c"],["c-fort.jpg","On a heritage trail","c"],["c-selfie.jpg","Evening out with friends, 2021","c"],["c-batch.jpg","The batch","c"],["c-camel.jpg","Desert trip with friends","c"],["c-suits.jpg","College friends, suited up","c"],
+ ["c-friend.jpg","With a college friend","c"],["c-night.jpg","A night out with the gang","c"],["c-suit.jpg","Suited up, 2019","c"],["c-group1.jpg","With classmates","c"],
+ ["c-evening.jpg","A formal evening, 2019","c"],["c-event.jpg","With professors at a college event","c"],["c-van.jpg","On the way, 2019","c"],["c-dinner.jpg","Dinner with friends","c"],
+ ["g-infosys.jpg","Infosys, Electronic City","i"],["g-code.jpg","Deep in code","i"],["g-campus.jpg","Infosys campus, Bengaluru","i"],["g-talk.jpg","Speaking at a workshop","t"],["g-bipard.jpg","Training at BIPARD Gaya","t"],
+ ["g-pool.jpg","Campus break","i"],["g-badminton.jpg","Badminton after work","b"],["p-infosys.jpg","Coffee and code","i"],["g-batch.jpg","Workshop batch","t"],
+ ["g-varanasi.jpg","Varanasi ghats","b"],["g-desk2.jpg","At my desk","i"],["g-event.jpg","With the team at an event","i"],["g-snooker.jpg","Snooker break","b"],["g-school.jpg","Rangoli day at school","t"],
+ ["g-avenue.jpg","Campus avenue","i"],["g-nandi.jpg","Foggy morning at Nandi Hills, Bengaluru","i"],["g-nandi2.jpg","Nandi Hills with friends","i"],["g-lunch.jpg","Team lunch","i"],["p-teacher.jpg","Certified for classroom action research","t"],["g-flight.jpg","Flying out of Delhi","b"],
+ ["g-group.jpg","With fellow participants","t"],["g-bipard2.jpg","With a batchmate at BIPARD Gaya","t"],["g-racket.jpg","Post-game selfie","b"],["g-friends.jpg","With friends","b"],["g-evening.jpg","Evening at BIPARD Gaya","t"],
+ ["p-desk.jpg","Laptop, notes and coffee","t"],["g-outing.jpg","Out and about","b"],["p-pune.jpg","Pune, 2022","b"]];
+const F=[["all","All"],["c","College days"],["i","Infosys & Bengaluru"],["t","Training & teaching"],["b","Beyond work"]];let fk="all",vis=[];
+let more=false;const drawGal=()=>{vis=G.filter(g=>fk==="all"||g[2]===fk);if(fk==="all"&&!more)vis=[0,13,26,4,14,27,1,15,32,5,18,28,2,16,30,6].map(i=>G[i]).filter(Boolean);$("more").hidden=!(fk==="all"&&!more);$("gal").innerHTML=vis.map((g,j)=>`<figure data-j="${j}" tabindex="0"><img src="${g[0]}" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join("");
+ $("filt").innerHTML=F.map(f=>`<button type="button" data-k="${f[0]}" aria-pressed="${f[0]===fk}">${f[1]}</button>`).join("")};
+$("more").onclick=()=>{more=true;drawGal()};drawGal();$("filt").onclick=e=>{const b=e.target.closest("button");if(b){fk=b.dataset.k;drawGal()}};
+let li=0;const lb=$("lb"),lbShow=j=>{li=(j+vis.length)%vis.length;$("lbi").src=vis[li][0];$("lbi").alt=vis[li][1];$("lbc").textContent=vis[li][1]};
+const open=j=>{lbShow(j);lb.classList.add("on");$("lbx").focus()},close=()=>lb.classList.remove("on");
+$("gal").onclick=e=>{const f=e.target.closest("figure");if(f)open(+f.dataset.j)};
+$("gal").onkeydown=e=>{const f=e.target.closest("figure");if(f&&(e.key==="Enter"||e.key===" ")){e.preventDefault();open(+f.dataset.j)}};
+$("lbx").onclick=close;$("lbp").onclick=()=>lbShow(li-1);$("lbn").onclick=()=>lbShow(li+1);
+lb.onclick=e=>{if(e.target===lb)close()};
+addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")lbShow(li-1);if(e.key==="ArrowRight")lbShow(li+1)});
+
+/* ===== Intro film ===== */
+const S=[
+ {x:150,y:170,n:"Graduate",k:"Chapter 1",h:"Computer Science Graduate",ph:["c-suit.jpg","c-solo.jpg","c-suits.jpg","c-evening.jpg"],side:"r",p:"College days: where it all began.",c:"Chapter 1. A Computer Science graduate who loved code, logic and words."},
+ {x:390,y:480,n:"Bengaluru",k:"Chapter 2",h:"Sr. Software Engineer, Infosys",ph:["g-infosys.jpg","g-campus.jpg","g-code.jpg","p-infosys.jpg"],side:"r",p:"Electronic City, Bengaluru",c:"Chapter 2. Infosys, Bengaluru. Senior Software Engineer: React, Node.js, MongoDB and AWS."},
+ {x:640,y:150,n:"Bihar",k:"Chapter 3",h:"Government Teacher",ph:["g-bipard.jpg","g-bipard2.jpg","g-evening.jpg"],side:"l",p:"Training at BIPARD Gaya",c:"Chapter 3. The turn: selected through BPSC and trained at BIPARD Gaya, to teach Computer Science in Bihar."},
+ {x:700,y:410,n:"Pan India",k:"Chapter 4",h:"Online Mentor",ph:["p-desk.jpg","g-desk2.jpg"],side:"l",p:"Class 10 · Class 12 · B.Tech CS",c:"Chapter 4. Mentoring Class 10, 12 and B.Tech CS students across India online, the way schools never did."},
+ {x:880,y:470,n:"",k:"The treasure",h:"Kumar Samvaad",ph:["p-square.jpg"],big:1,p:"Learn • Discuss • Grow, with Kumar Sir",c:"The treasure: Kumar Samvaad. Started at the end of 2026, for every student who wants to learn."}
+];
+const svg=$("map"),route=$("route"),trail=$("trail"),pin=$("pin"),card=$("card"),cap=$("cap"),chest=$("chest"),chap=$("chap"),ttl=$("ttl"),
+ prog=$("prog"),tm=$("time"),playB=$("play"),stageEl=$("stage"),cv=$("fx"),cx=cv.getContext("2d");
+const mq=matchMedia("(max-width:700px)"),fit=()=>svg.setAttribute("preserveAspectRatio",mq.matches?"xMidYMin meet":"xMidYMid slice");fit();mq.addEventListener?.("change",fit);
+/* ambient art */
+$("glyphs").innerHTML=[["</>",80,560],["π",270,90],["∑",520,560],["AI",470,330],["{ }",800,250],["E=mc²",230,300],["√x",960,560],["01",60,400],["∫",590,40],["Δ",350,200]].map(g=>`<text class="glyph" x="${g[1]}" y="${g[2]}">${g[0]}</text>`).join("");
+$("circuit").innerHTML=[[40,40,"h120v60h80"],[960,180,"h-60v120h-50"],[30,250,"h70v-40h60"],[520,600,"v-50h120v-40"],[260,600,"v-70h-60"]].map(c=>`<path d="M${c[0]} ${c[1]}${c[2]}"/>`).join("")+[[240,100],[130,210],[850,300],[640,510],[200,530]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="#26385a"/>`).join("");
+let rs="";for(let i=0;i<12;i++)rs+=`<path transform="rotate(${i*30})" d="M-7-40L0-120L7-40Z"/>`;$("rays").innerHTML=rs;
+const L=route.getTotalLength();trail.style.strokeDasharray=L;trail.style.strokeDashoffset=L;
+const at=S.map(s=>{let b=0,bd=1e9;for(let l=0;l<=L;l+=2){const p=route.getPointAtLength(l),d=(p.x-s.x)**2+(p.y-s.y)**2;if(d<bd){bd=d;b=l}}return b});at[0]=0;at[4]=L;
+$("stops").innerHTML=S.slice(0,4).map((s,i)=>`<g transform="translate(${s.x} ${s.y})"><circle class="ring" r="18" fill="none" stroke="#ffd84a" stroke-width="2" style="animation-delay:${-i*.5}s"/><path d="M-13-13L13 13M13-13L-13 13" stroke="#ffd84a" stroke-width="7" stroke-linecap="round"/><text x="${i>1?-26:26}" y="${i===1?40:-18}" text-anchor="${i>1?"end":"start"}">${s.n}</text></g>`).join("");
+/* timeline */
+const SEG=[{m:"title",d:3200}];S.forEach((s,i)=>{if(i)SEG.push({m:"move",a:i-1,b:i,d:2300});SEG.push({m:"stop",i,d:i===4?9000:Math.max(3600,s.ph.length*1900)})});
+const TOT=SEG.reduce((a,s)=>a+s.d,0),fmt=ms=>{const s=Math.floor(ms/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+tm.textContent="0:00 / "+fmt(TOT);
+/* coins */
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const P=Array.from({length:90},()=>({a:-Math.PI/2+(rnd()-.5)*2.2,v:.35+rnd()*.55,s:4+rnd()*7,sp:rnd()*6,k:rnd()<.7}));
+let cur=-1,t=0,run=false,last=0,cam=null,capFull="",capN=-1;
+const camFor=(x,y,Z)=>{const H=Z*.62;let X=Math.max(-120,Math.min(1120-Z,x-Z/2)),Y=Math.max(-80,Math.min(700-H,y-H/2));return[X,Y,Z,H]};
+const show=i=>{if(i===cur)return;cur=i;const s=S[i];card.classList.remove("show");
+ setTimeout(()=>{if(cur!==i)return;card.className="card "+(s.big?"big":s.side+(s.ph.length>2?" multi":""));
+  card.innerHTML=`<div class="ph">${s.ph.length?s.ph.map((p,j)=>`<img src="${p}" alt="" style="--dx:${[-4,4,-3,3][j%4]}%;--dy:${[3,-3,-2,2][j%4]}%"${j?"":' class="on"'}>`).join("")+(s.ph.length>1?`<span class="dots">${s.ph.map((p,j)=>`<i${j?"":' class="on"'}></i>`).join("")}</span>`:""):"<b>&lt;/&gt;</b>"}</div><div><small>${s.k}</small><h3>${s.h}</h3><p>${s.p}</p></div>`;
+  setTimeout(()=>{if(cur===i)card.classList.add("show")},40)},s.big?1900:200);
+ capFull=s.c;capN=-1;chap.textContent=s.k;chap.classList.add("show")};
+const draw=dt=>{
+ let r=t,l=0,seg=SEG[SEG.length-1],tgt;
+ for(const s of SEG){if(r<=s.d){seg=s;break}r-=s.d}
+ ttl.classList.toggle("show",seg.m==="title"&&r<2700);
+ if(seg.m==="title"){l=0;tgt=[0,0,1000,620];chap.classList.remove("show");cap.textContent="";cur=-1;card.classList.remove("show")}
+ else if(seg.m==="move"){const f=r/seg.d,e=f<.5?4*f*f*f:1-(-2*f+2)**3/2;l=at[seg.a]+(at[seg.b]-at[seg.a])*e;card.classList.remove("show");
+  const p=route.getPointAtLength(l);tgt=camFor(p.x,p.y,700)}
+ else{l=at[seg.i];show(seg.i);const s=S[seg.i];
+  if(s.big){tgt=r<2000?camFor(880,440,560):[0,0,1000,620]}else{tgt=camFor(s.x+(s.side==="r"?190:-190),s.y,640)}
+  const im=card.querySelectorAll(".ph img");if(im.length>1){const k=Math.min(im.length-1,Math.floor(r/(seg.d/im.length)));im.forEach((e,j)=>e.classList.toggle("on",j===k));card.querySelectorAll(".dots i").forEach((e,j)=>e.classList.toggle("on",j===k))}
+  const n=Math.min(capFull.length,Math.floor(r/24));if(n!==capN){capN=n;cap.textContent=capFull.slice(0,n)}}
+ if(seg.m==="stop"&&S[seg.i].big){chest.classList.toggle("shake",r<900);chest.classList.toggle("open",r>=900)}else{chest.classList.remove("shake","open")}
+ const p=route.getPointAtLength(l);pin.setAttribute("transform",`translate(${p.x} ${p.y})`);trail.style.strokeDashoffset=L-l;
+ if(!cam||!dt)cam=tgt.slice();else{const k=1-Math.exp(-dt/380);cam=cam.map((v,j)=>v+(tgt[j]-v)*k)}
+ svg.setAttribute("viewBox",cam.map(v=>v.toFixed(1)).join(" "));
+ /* coin burst */
+ const w=cv.clientWidth,h=cv.clientHeight,dpr=Math.min(2,devicePixelRatio||1);
+ if(cv.width!==Math.round(w*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr)}
+ cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,w,h);
+ if(seg.m==="stop"&&S[seg.i].big&&r>900){const tau=(r-900)/1000,sr=stageEl.getBoundingClientRect(),cr=chest.getBoundingClientRect(),ox=cr.left-sr.left+cr.width/2,oy=cr.top-sr.top+cr.height*.3,sc=w/900;
+  for(const q of P){const tt=tau-q.sp*.05;if(tt<0)continue;const x=ox+Math.cos(q.a)*q.v*900*sc*tt*.9,y=oy+Math.sin(q.a)*q.v*900*sc*tt+520*sc*tt*tt;if(y>h+20)continue;
+   const al=Math.max(0,1-tau/6);cx.globalAlpha=al;
+   if(q.k){cx.fillStyle="#ffd84a";cx.strokeStyle="#a8790a";cx.lineWidth=1.5;cx.beginPath();cx.ellipse(x,y,q.s*sc+2,(q.s*sc+2)*Math.abs(Math.cos(tt*8+q.sp)),0,0,7);cx.fill();cx.stroke()}
+   else{cx.fillStyle="#fff";const z=q.s*sc*.8+1;cx.beginPath();cx.moveTo(x,y-z*2);cx.lineTo(x+z*.5,y);cx.lineTo(x,y+z*2);cx.lineTo(x-z*.5,y);cx.closePath();cx.fill()}}
+  cx.globalAlpha=1}
+ prog.style.width=(t/TOT*100)+"%";tm.textContent=fmt(t)+" / "+fmt(TOT)};
+const loop=now=>{if(!run)return;const dt=now-last;last=now;t=Math.min(TOT,t+dt);draw(dt);if(t>=TOT){run=false;playB.textContent="↺ Replay";return}requestAnimationFrame(loop)};
+const play=()=>{if(t>=TOT){t=0;cur=-1;cam=null}run=true;last=performance.now();playB.textContent="❚❚ Pause";requestAnimationFrame(loop)};
+const pause=()=>{run=false;playB.textContent="▶ Play"};
+playB.onclick=()=>run?pause():play();stageEl.onclick=()=>run?pause():play();
+$("heroPlay").addEventListener("click",()=>setTimeout(()=>{if(!run){t=0;cur=-1;cam=null;play()}},600));
+addEventListener("resize",()=>{if(!run)draw(0)});
+draw(0);
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!reduce&&"IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&t===0&&!run){play();io.disconnect()}},{threshold:.45});io.observe(stageEl)}
+
+/* ===== Contact & feedback ===== */
+const gm=(s,b)=>"https://mail.google.com/mail/?view=cm&fs=1&to="+EMAIL+"&su="+encodeURIComponent(s)+"&body="+encodeURIComponent(b);
+$("gm").href=gm("Opportunity for Anshu Kumar","Hello Anshu,\n\n");
+const copy=async(tx,el,msg)=>{try{await navigator.clipboard.writeText(tx);el.textContent=msg}catch(e){el.textContent="Copy didn't work here. Select the text and copy it."}};
+$("copy").onclick=()=>copy(EMAIL,$("cnote"),"Email copied.");
+let rating=5;const st=$("stars");
+const drawStars=()=>{st.innerHTML=[1,2,3,4,5].map(n=>`<button type="button" role="radio" aria-checked="${n===rating}" aria-label="${n} star${n>1?"s":""}" class="${n<=rating?"on":""}" data-n="${n}">★</button>`).join("")};
+drawStars();st.onclick=e=>{const b=e.target.closest("button");if(b){rating=+b.dataset.n;drawStars();st.querySelector(`[data-n="${rating}"]`).focus()}};
+const fbText=()=>`Name: ${$("fn").value}\nI am a: ${$("fr").value}\nRating: ${"★".repeat(rating)} (${rating}/5)\n\n${$("fm").value}`;
+const fnote=$("fnote");
+$("fb").onsubmit=e=>{e.preventDefault();const a=document.createElement("a");a.href=gm(`Kumar Samvaad feedback from ${$("fr").value}`,fbText());a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
+ fnote.textContent="Gmail opened with your feedback. Press Send there. No Gmail? Copy the message and email it to "+EMAIL+"."};
+$("fc").onclick=()=>copy(fbText(),fnote,"Message copied. Paste it in an email to "+EMAIL+".");
+if("serviceWorker" in navigator&&window.top===window.self){try{navigator.serviceWorker.register("sw.js")}catch(e){}}
+}
+</script>
+</body>
+</html>
